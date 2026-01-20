@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Student Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Courier+Prime:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- NEO-BRUTALIST DESIGN SYSTEM --- */
+        :root {
+            --bg-color: #f0f0f0;
+            --main-accent: #FF5E5B; /* Hot Red */
+            --secondary-accent: #00CECB; /* Teal */
+            --border-color: #000000;
+            --shadow-offset: 6px;
+        }
+
+        body {
+            font-family: 'Courier Prime', monospace;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+            /* Dot Grid Background */
+            background-image: radial-gradient(var(--border-color) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* --- THE BOXES (CARDS) --- */
+        .box {
+            background: white;
+            border: 4px solid var(--border-color);
+            box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
+            margin-bottom: 30px;
+            padding: 20px;
+            transition: all 0.2s ease;
+        }
+
+        .box:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 10px 10px 0px var(--border-color);
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1 {
+            font-family: 'Black Ops One', cursive;
+            font-size: 3rem;
+            text-transform: uppercase;
+            margin: 0;
+            text-shadow: 3px 3px 0px var(--secondary-accent);
+        }
+
+        h2 {
+            background: var(--border-color);
+            color: white;
+            display: inline-block;
+            padding: 5px 15px;
+            transform: rotate(-2deg);
+            margin-top: 0;
+        }
+
+        /* --- BUTTONS --- */
+        .btn {
+            background: var(--main-accent);
+            border: 3px solid var(--border-color);
+            font-family: 'Black Ops One', cursive;
+            font-size: 1.2rem;
+            padding: 15px 30px;
+            cursor: pointer;
+            box-shadow: 4px 4px 0px var(--border-color);
+            text-decoration: none;
+            color: black;
+            display: inline-block;
+        }
+
+        .btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0px var(--border-color);
+        }
+
+        /* --- LISTS --- */
+        ul { list-style: none; padding: 0; }
+        li {
+            border-bottom: 2px dashed var(--border-color);
+            padding: 10px 0;
+            font-size: 1.1rem;
+        }
+        li:last-child { border-bottom: none; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .box { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="box" style="background: var(--secondary-accent); text-align: center;">
+            <h1>CASCADE HQ</h1>
+            <p><strong>ACADEMIC HEAD:</strong> AYUSH GAUTAM</p>
+            <p><strong>STATUS:</strong> ONLINE 🟢</p>
+        </header>
+
+        <div class="box">
+            <h2>📢 LATEST INTEL</h2>
+            <p>The "Dirty Data Decathlon" is live! Download the dataset before the server crashes.</p>
+            <a href="#" class="btn" onclick="alert('BOOM! Download started (fake)!')">DOWNLOAD DATA</a>
+        </div>
+
+        <div class="box">
+            <h2>🗓️ UPCOMING MISSIONS</h2>
+            <ul>
+                <li><strong>TODAY:</strong> Data Cleaning Speedrun (Room 101)</li>
+                <li><strong>TOMORROW:</strong> Python vs Excel Deathmatch</li>
+                <li><strong>FRIDAY:</strong> Pizza & Debugging Party</li>
+            </ul>
+        </div>
+
+        <div class="box" style="text-align: center;">
+            <h2>🔗 QUICK LINKS</h2>
+            <br>
+            <a href="#" class="btn" style="background: #FFEB3B;">SUBMIT HOMEWORK</a>
+            <br><br>
+            <a href="#" class="btn" style="background: white;">CONTACT AYUSH</a>
+        </div>
+
+        <div style="text-align: center; font-size: 0.8rem; opacity: 0.7;">
+            <p>BUILT FOR CASCADE STUDENTS | © 2025</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
